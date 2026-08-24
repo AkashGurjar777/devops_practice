@@ -1,6 +1,5 @@
 # devops_practice
 This is my DevOps Practice folder, in which I store all my devops related notes and scripts, which I practiced. Thank you.
-<<<<<<< HEAD
 <br>
 Author: Akash Gurjar
 
@@ -30,7 +29,3 @@ Git:
 
 - Git merge
 - Git pull (download the changes remote to local)
-=======
-
-Author: Akash Gurjar
->>>>>>> main
