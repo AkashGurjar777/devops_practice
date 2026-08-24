@@ -29,3 +29,7 @@ Git:
 
 - Git merge
 - Git pull (download the changes remote to local)
+- resolve merge conflict
+
+
+#Now remove this changes.
